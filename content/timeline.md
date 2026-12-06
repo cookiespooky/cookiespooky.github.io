@@ -34,8 +34,8 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">В инструкции о том, как агент перестаёт читать весь проект, новый замер: агент ошибался не от нехватки контекста, а от устаревших фактов в правилах, и после их чистки ответил верно на все 20 вопросов. <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Над лентой изменений появилась схема — она же превью ссылки на ленту. <a class="tl-more" href="https://antonlozhkin.ru/timeline/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">В инструкции о том, как агент перестаёт читать весь проект, новый замер: агент ошибался не от нехватки контекста, а от устаревших фактов в правилах, и после их чистки ответил верно на все 20 вопросов. <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Над лентой изменений появилась схема — она же превью ссылки на ленту. <a class="tl-more" href="https://antonlozhkin.ru/timeline/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -81,7 +81,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">У инструкции о том, как агент перестаёт читать весь проект, появилась схема замеров — над текстом и в превью ссылки. <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">У инструкции о том, как агент перестаёт читать весь проект, появилась схема замеров — над текстом и в превью ссылки. <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -101,14 +101,14 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Статьи переписаны коротко: в каждой одна мысль в начале, повторы между ними заменены ссылками, а замеры расхода ИИ-агента собраны в одну инструкцию <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Статьи переписаны коротко: в каждой одна мысль в начале, повторы между ними заменены ссылками, а замеры расхода ИИ-агента собраны в одну инструкцию <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
 </ul>
 </div>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">На Windows Codex и Gemini в терминале идут через свой сервер сами, без ручных команд, а при оборванной связи не уходят напрямую; уведомление о новой версии теперь видят только те, для чьей системы она вышла <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3.1">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На Windows Codex и Gemini в терминале идут через свой сервер сами, без ручных команд, а при оборванной связи не уходят напрямую; уведомление о новой версии теперь видят только те, для чьей системы она вышла <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3.1">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -127,14 +127,14 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Инструкция: как устроить файлы проекта, чтобы Claude Code и Codex читали на задачу только нужное, с готовым текстом для агента <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Инструкция: как устроить файлы проекта, чтобы Claude Code и Codex читали на задачу только нужное, с готовым текстом для агента <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
 </ul>
 </div>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">На Mac Codex и Gemini в терминале идут через свой сервер сами, без ручных команд; по желанию — расширение Codex или весь VS Code, а точка у значка показывает состояние туннеля <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На Mac Codex и Gemini в терминале идут через свой сервер сами, без ручных команд; по желанию — расширение Codex или весь VS Code, а точка у значка показывает состояние туннеля <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3">Открыть →</a></span></li>
 <li><span class="tl-kind">исправлено</span><span class="tl-text">На Mac всегда работает одна копия Proxy Tunnel: старая копия, оставшаяся на диске, больше не запускается рядом после перезагрузки <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2.1">Открыть →</a></span></li>
 </ul>
 </div>
@@ -157,7 +157,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Замеры: что в устройстве хранилища экономит агенту шаги, на двух хранилищах одной таблицей <a class="tl-more" href="https://antonlozhkin.ru/notes/zamery-pamyati/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Замеры: что в устройстве хранилища экономит агенту шаги, на двух хранилищах одной таблицей <a class="tl-more" href="https://antonlozhkin.ru/notes/zamery-pamyati/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -169,19 +169,19 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Сайт Life OS называет её экосистемой управления процессами — тем, чем она стала для компаний.</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Сайт Life OS называет её экосистемой управления процессами — тем, чем она стала для компаний.</span></li>
 </ul>
 </div>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Бесплатный шаблон хранилища Obsidian для работы с ИИ-агентом можно скачать — архивом или с GitHub. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/lifeos-templates/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">В гайде по Obsidian — где работать с ИИ-агентом: в VS Code или Cursor, в приложении Claude или Codex и в Life OS. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/obsidian-ai-agent/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Гайд по Obsidian обновлён: метод Life OS, статья о работе с ИИ-агентом, страница шаблонов хранилища и оформление гайда «Вайбкодинг с нуля». <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">На сайте — четыре текста о Life OS: как показывал её в Threads, как строил позиционирование вместе с ИИ и как созвон становится задачами. <a class="tl-more" href="https://antonlozhkin.ru/notes/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Бесплатный шаблон хранилища Obsidian для работы с ИИ-агентом можно скачать — архивом или с GitHub. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/lifeos-templates/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">В гайде по Obsidian — где работать с ИИ-агентом: в VS Code или Cursor, в приложении Claude или Codex и в Life OS. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/obsidian-ai-agent/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Гайд по Obsidian обновлён: метод Life OS, статья о работе с ИИ-агентом, страница шаблонов хранилища и оформление гайда «Вайбкодинг с нуля». <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На сайте — четыре текста о Life OS: как показывал её в Threads, как строил позиционирование вместе с ИИ и как созвон становится задачами. <a class="tl-more" href="https://antonlozhkin.ru/notes/">Открыть →</a></span></li>
 <li><span class="tl-kind">исправлено</span><span class="tl-text">Страницы проектов под antonlozhkin.ru — гайд по Obsidian, документация и шаблоны Notepub — снова открываются. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Шаблон Life OS «С памятью» — вектор, цели, план дня, журнал решений и интеграции поверх бесплатного — можно купить. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/lifeos-templates/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Шаблон Life OS «С памятью» — вектор, цели, план дня, журнал решений и интеграции поверх бесплатного — можно купить. <a class="tl-more" href="https://antonlozhkin.ru/obsidian-guide/lifeos-templates/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -194,7 +194,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://haze-tech.ru/">Haze</a></div>
 <ul class="tl-list">
 <li><span class="tl-kind">исправлено</span><span class="tl-text">Haze снова работает на новом сервере после атаки на хостинг; данные до сбоя восстановить не удалось, мастерам объясняет страница с инструкцией <a class="tl-more" href="https://haze-tech.ru/posle-sboya/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Мастер записывает заказ сразу и запускает разогрев кнопкой позже, ставит кальян без микса, правит оплату у уже забранного кальяна и собирает отзывы гостей по QR-коду — мастер их не скрывает</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Мастер записывает заказ сразу и запускает разогрев кнопкой позже, ставит кальян без микса, правит оплату у уже забранного кальяна и собирает отзывы гостей по QR-коду — мастер их не скрывает</span></li>
 </ul>
 </div>
 
@@ -202,7 +202,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://veralozhkina.ru/">veralozhkina.ru</a></div>
 <ul class="tl-list">
 <li><span class="tl-text">Можно узнать свою карту таро по дате рождения: три карты о сильной стороне и тени — портрет, а не прогноз. <a class="tl-more" href="https://veralozhkina.ru/astro-taro/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Ссылки на страницы сайта приходят в мессенджеры и соцсети с картинкой, а карту по дате рождения теперь находит поиск.</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Ссылки на страницы сайта приходят в мессенджеры и соцсети с картинкой, а карту по дате рождения теперь находит поиск.</span></li>
 </ul>
 </div>
 
@@ -272,7 +272,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Сайты Gemini и ChatGPT идут через свой сервер сразу после установки, без ручной настройки списка сайтов <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Сайты Gemini и ChatGPT идут через свой сервер сразу после установки, без ручной настройки списка сайтов <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -291,7 +291,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Когда на сервере идут техработы, чат с ассистентом и разбор речи прямо говорят об этом и ведут в Telegram, а не пропадают молча.</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Когда на сервере идут техработы, чат с ассистентом и разбор речи прямо говорят об этом и ведут в Telegram, а не пропадают молча.</span></li>
 </ul>
 </div>
 
@@ -311,8 +311,8 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
 <li><span class="tl-text">Вышла первая версия для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую, сервер настраивается из программы одной кнопкой <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.0">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Программа сама сообщает, когда вышла новая версия, а кнопка «?» в её окне объясняет, с чего начать</span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Установку можно пройти вместе с ИИ-помощником: он ведёт по шагам по инструкции из репозитория и знает, что делать при каждой ошибке <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel#readme">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Программа сама сообщает, когда вышла новая версия, а кнопка «?» в её окне объясняет, с чего начать</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Установку можно пройти вместе с ИИ-помощником: он ведёт по шагам по инструкции из репозитория и знает, что делать при каждой ошибке <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel#readme">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -386,7 +386,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Для компаний — подробная страница про Life OS: что видно на дашборде, откуда берутся данные, где они хранятся и как проходит внедрение <a class="tl-more" href="https://antonlozhkin.ru/blog/life-os-dlya-kompanii/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Для компаний — подробная страница про Life OS: что видно на дашборде, откуда берутся данные, где они хранятся и как проходит внедрение <a class="tl-more" href="https://antonlozhkin.ru/blog/life-os-dlya-kompanii/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -394,10 +394,10 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
 <ul class="tl-list">
 <li><span class="tl-text">Notepub открыт по лицензии MIT: его можно брать, менять и использовать в своих проектах.</span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Документация Notepub обновлена под версию 0.1.9: новый раздел про SEO, рабочие ссылки между страницами <a class="tl-more" href="https://antonlozhkin.ru/np/ru/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Сборка сама проверяет SEO страниц и подсказывает, где нет описания или повторяется заголовок; у записей появились RSS, даты из истории и разметка для поисковиков <a class="tl-more" href="https://github.com/cookiespooky/notepub/releases/tag/v0.1.9">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Документация Notepub обновлена под версию 0.1.9: новый раздел про SEO, рабочие ссылки между страницами <a class="tl-more" href="https://antonlozhkin.ru/np/ru/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Сборка сама проверяет SEO страниц и подсказывает, где нет описания или повторяется заголовок; у записей появились RSS, даты из истории и разметка для поисковиков <a class="tl-more" href="https://github.com/cookiespooky/notepub/releases/tag/v0.1.9">Открыть →</a></span></li>
 <li><span class="tl-kind">исправлено</span><span class="tl-text">Ссылки на сайтах Notepub снова открываются в той же вкладке, а не каждая в новой <a class="tl-more" href="https://antonlozhkin.ru/np-template-docs/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Три готовых шаблона сайта, который ведётся в Obsidian: документация, сайт услуг и личный блог — у каждого живое демо и кнопка, чтобы взять его себе <a class="tl-more" href="https://antonlozhkin.ru/np/ru/docs/template-repos/">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Три готовых шаблона сайта, который ведётся в Obsidian: документация, сайт услуг и личный блог — у каждого живое демо и кнопка, чтобы взять его себе <a class="tl-more" href="https://antonlozhkin.ru/np/ru/docs/template-repos/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -421,7 +421,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">На главной Life OS у каждого процесса — сообщения, сделки, документа, идеи и вопроса — своя живая схема: видно, как пришедшее становится записью и строкой на дашборде. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/#how">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На главной Life OS у каждого процесса — сообщения, сделки, документа, идеи и вопроса — своя живая схема: видно, как пришедшее становится записью и строкой на дашборде. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/#how">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -433,7 +433,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">лучше</span><span class="tl-text">Ссылка на сайт Life OS в мессенджерах и соцсетях приходит с картинкой, у вкладки появился значок.</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Ссылка на сайт Life OS в мессенджерах и соцсетях приходит с картинкой, у вкладки появился значок.</span></li>
 </ul>
 </div>
 
@@ -465,7 +465,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
 <ul class="tl-list">
 <li><span class="tl-part">Документ по шаблону</span><span class="tl-text">Документ теперь собирается и с экрана компании: на странице сделки — кнопка шаблона, система спрашивает только то, чего в сделке нет, и печатает PDF. Шаблон может повторять сложное оформление своего образца — шапку с логотипом, таблицу товаров. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/documents/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">На главной сайта видно, что приходит в систему, что она с этим делает и что получается на выходе — схемой в три экрана, с описанием каждой точки.</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На главной сайта видно, что приходит в систему, что она с этим делает и что получается на выходе — схемой в три экрана, с описанием каждой точки.</span></li>
 <li><span class="tl-part">Экран для сотрудников</span><span class="tl-text">На экране компании появился раздел настроек: подключения почты, доски сделок, банка и соцсетей — что подключено, чего не хватает, поля для ключей и кнопка проверки связи. Ключи хранятся на своём компьютере; страница показывает только, задан ключ или нет. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/staff-app/">Открыть →</a></span></li>
 <li><span class="tl-part">Экран для сотрудников</span><span class="tl-text">У экрана компании появилось меню слева с открытыми сделками, одна домашняя страница с вкладками, страницы контактов и сотрудников. На странице сделки сразу видно, чего не хватает для закрытия, а на домашней — короткая лента: что пришло и что с этим сделано. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/staff-app/">Открыть →</a></span></li>
 </ul>
@@ -505,7 +505,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
 <li><span class="tl-text">В лаборатории появилась идея, на которой стоит Life OS: порядок в делах — это связи, а не папки <a class="tl-more" href="https://antonlozhkin.ru/lab/life-os/">Открыть →</a></span></li>
-<li><span class="tl-kind">лучше</span><span class="tl-text">Главная стала картой: в центре автор, вокруг четыре направления и то, что в них сделано; нажатие на узел ведёт к проекту, а работы для заказчиков собраны на отдельной странице</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Главная стала картой: в центре автор, вокруг четыре направления и то, что в них сделано; нажатие на узел ведёт к проекту, а работы для заказчиков собраны на отдельной странице</span></li>
 </ul>
 </div>
 
