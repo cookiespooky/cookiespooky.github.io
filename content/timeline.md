@@ -12,7 +12,7 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*115 изменений в 7 проектах: с 6 февраля 2026 по 6 декабря 2026.*
+*110 изменений в 6 проектах: с 6 февраля 2026 по 6 декабря 2026.*
 
 
 ## 6 декабря 2026
@@ -69,7 +69,7 @@ og_image: "/assets/visuals/timeline.png"
 
 ## 16 ноября 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>В блоге veralozhkina.ru вышли девять статей: о колоде, карте по дате рождения, архетипах, Тени, синхроничности, архетипах Юнга, Аниме и Анимусе, Персоне и вопросах о работе. У инструкции о том, как агент перестаёт читать весь проект, появилась схема замеров.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>У инструкции о том, как агент перестаёт читать весь проект, появилась схема замеров.</p>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
@@ -82,14 +82,6 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
 <ul class="tl-list">
 <li><span class="tl-kind">улучшено</span><span class="tl-text">У инструкции о том, как агент перестаёт читать весь проект, появилась схема замеров — над текстом и в превью ссылки. <a class="tl-more" href="https://antonlozhkin.ru/notes/kak-agent-ne-chitaet-ves-proekt/">Открыть →</a></span></li>
-</ul>
-</div>
-
-<div class="tl-card">
-<div class="tl-card__head"><a href="https://veralozhkina.ru/">veralozhkina.ru</a></div>
-<ul class="tl-list">
-<li><span class="tl-text">В блоге пять новых статей: как выбрать колоду, карта по дате рождения, архетипы и старшие арканы по порядку, Тень по Юнгу, синхроничность. <a class="tl-more" href="https://veralozhkina.ru/blog/">Открыть →</a></span></li>
-<li><span class="tl-text">Ещё четыре статьи в блоге: архетипы Юнга, Анима и Анимус, Персона и вопросы таро о работе; статьи связаны ссылками друг с другом. <a class="tl-more" href="https://veralozhkina.ru/blog/">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -188,21 +180,13 @@ og_image: "/assets/visuals/timeline.png"
 
 ## 9 ноября 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>Haze переехал на новый сервер после потери данных у старого хостинга и получил правки от мастера: отложенный разогрев, кальян без микса, оплату задним числом и отзывы гостей по QR-коду. На сайте Веры появилась карта таро по дате рождения, а ссылки на сайт приходят в соцсети с картинкой.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Haze переехал на новый сервер после потери данных у старого хостинга и получил правки от мастера: отложенный разогрев, кальян без микса, оплату задним числом и отзывы гостей по QR-коду.</p>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://haze-tech.ru/">Haze</a></div>
 <ul class="tl-list">
 <li><span class="tl-kind">исправлено</span><span class="tl-text">Haze снова работает на новом сервере после атаки на хостинг; данные до сбоя восстановить не удалось, мастерам объясняет страница с инструкцией <a class="tl-more" href="https://haze-tech.ru/posle-sboya/">Открыть →</a></span></li>
 <li><span class="tl-kind">улучшено</span><span class="tl-text">Мастер записывает заказ сразу и запускает разогрев кнопкой позже, ставит кальян без микса, правит оплату у уже забранного кальяна и собирает отзывы гостей по QR-коду — мастер их не скрывает</span></li>
-</ul>
-</div>
-
-<div class="tl-card">
-<div class="tl-card__head"><a href="https://veralozhkina.ru/">veralozhkina.ru</a></div>
-<ul class="tl-list">
-<li><span class="tl-text">Можно узнать свою карту таро по дате рождения: три карты о сильной стороне и тени — портрет, а не прогноз. <a class="tl-more" href="https://veralozhkina.ru/astro-taro/">Открыть →</a></span></li>
-<li><span class="tl-kind">улучшено</span><span class="tl-text">Ссылки на страницы сайта приходят в мессенджеры и соцсети с картинкой, а карту по дате рождения теперь находит поиск.</span></li>
 </ul>
 </div>
 
@@ -279,14 +263,7 @@ og_image: "/assets/visuals/timeline.png"
 
 ## 2 ноября 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>Life OS запустила первый сайт не для себя — сайт таролога: страницы на Notepub, статьи блога по замеру спроса из хранилища. На antonlozhkin.ru сервисы во время техработ на сервере больше не пропадают молча, а говорят, что временно недоступны.</p>
-
-<div class="tl-card">
-<div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
-<ul class="tl-list">
-<li><span class="tl-text">На Life OS работает сайт таролога: страницы собраны на Notepub, а статьи блога пишутся по замеру спроса прямо из хранилища. <a class="tl-more" href="https://veralozhkina.ru/">Открыть →</a></span></li>
-</ul>
-</div>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>На antonlozhkin.ru сервисы во время техработ на сервере больше не пропадают молча, а говорят, что временно недоступны.</p>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/">antonlozhkin.ru</a></div>
@@ -672,4 +649,3 @@ og_image: "/assets/visuals/timeline.png"
 - [Proxy Tunnel](https://antonlozhkin.ru/cases/proxy-tunnel/) — Программа для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
-- [veralozhkina.ru](https://veralozhkina.ru/) — Сайт Веры Ложкиной: аналитические расклады на таро в духе Юнга, блог и карта таро по дате рождения.
