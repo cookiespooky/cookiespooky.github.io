@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*110 изменений в 6 проектах: с 6 февраля 2026 по 6 декабря 2026.*
+*111 изменений в 7 проектах: с 6 февраля 2026 по 7 декабря 2026.*
+
+
+## 7 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Автопостер: открытая очередь постов для Threads, где ИИ-помощник пишет черновики, человек утверждает, а статистика возвращается в следующую пачку.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/autoposter">Автопостер</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Вышел Автопостер 0.1.0: ИИ-помощник пишет черновики для Threads по залетевшим постам аккаунта, выходят только утверждённые, по расписанию, с видео и каруселями, а статистика возвращается к нему для следующей пачки. <a class="tl-more" href="https://github.com/cookiespooky/autoposter/releases/tag/v0.1.0">Открыть →</a></span></li>
+</ul>
+</div>
 
 
 ## 6 декабря 2026
@@ -647,5 +659,6 @@ og_image: "/assets/visuals/timeline.png"
 - [Языковой тьютор](https://t.me/linguotutorobot) — Тьютор для занятий языком в Telegram и ВКонтакте.
 - [Notepub](https://github.com/cookiespooky/notepub) — Движок, который собирает сайт из папки с текстами.
 - [Proxy Tunnel](https://antonlozhkin.ru/cases/proxy-tunnel/) — Программа для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую.
+- [Автопостер](https://github.com/cookiespooky/autoposter) — Очередь постов для Threads: публикует только утверждённое, собирает статистику и готовит ИИ-помощнику сводку для следующих черновиков.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
