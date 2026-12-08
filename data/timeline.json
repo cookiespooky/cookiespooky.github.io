@@ -3,7 +3,7 @@
   {
    "date": "2026-12-08",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/tg-tool",
+   "link": "https://github.com/cookiespooky/tg-tool/releases/tag/v0.1.0",
    "part": "",
    "project": "tgtool",
    "text": "Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить."

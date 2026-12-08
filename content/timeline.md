@@ -22,7 +22,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/tg-tool">tg-tool</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить.</span></li>
+<li><span class="tl-text">Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить. <a class="tl-more" href="https://github.com/cookiespooky/tg-tool/releases/tag/v0.1.0">Открыть →</a></span></li>
 </ul>
 </div>
 
