@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*111 изменений в 7 проектах: с 6 февраля 2026 по 7 декабря 2026.*
+*112 изменений в 8 проектах: с 6 февраля 2026 по 8 декабря 2026.*
+
+
+## 8 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел tg-tool: открытый инструмент, который даёт ИИ-помощнику Telegram без доступа к аккаунту — через бота-приёмник с шифрованием и чтение без права отправки.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/tg-tool">tg-tool</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить.</span></li>
+</ul>
+</div>
 
 
 ## 7 декабря 2026
@@ -660,5 +672,6 @@ og_image: "/assets/visuals/timeline.png"
 - [Notepub](https://github.com/cookiespooky/notepub) — Движок, который собирает сайт из папки с текстами.
 - [Proxy Tunnel](https://antonlozhkin.ru/cases/proxy-tunnel/) — Программа для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую.
 - [Автопостер](https://github.com/cookiespooky/autoposter) — Очередь постов для Threads: публикует только утверждённое, собирает статистику и готовит ИИ-помощнику сводку для следующих черновиков.
+- [tg-tool](https://github.com/cookiespooky/tg-tool) — Два узких входа в Telegram для ИИ-помощника: бот-приёмник с шифрованием на сервере и чтение личного аккаунта без права отправки.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
