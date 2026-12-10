@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*112 изменений в 8 проектах: с 6 февраля 2026 по 8 декабря 2026.*
+*113 изменений в 8 проектах: с 6 февраля 2026 по 10 декабря 2026.*
+
+
+## 10 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>В tg-tool вышел граф своего круга в Telegram: люди, группы и связи на одной странице, которая работает без сети.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/tg-tool">tg-tool</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">В tg-tool появился граф своего круга в Telegram: люди, группы и связи между ними — одна HTML-страница, которая открывается без сети и не уходит в интернет; по таблице людей можно фильтровать, у каждого — его фото и то, что он писал о себе.</span></li>
+</ul>
+</div>
 
 
 ## 8 декабря 2026
