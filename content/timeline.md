@@ -12,17 +12,24 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*113 изменений в 8 проектах: с 6 февраля 2026 по 10 декабря 2026.*
+*114 изменений в 9 проектах: с 6 февраля 2026 по 10 декабря 2026.*
 
 
 ## 10 декабря 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>В tg-tool вышел граф своего круга в Telegram: люди, группы и связи на одной странице, которая работает без сети.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>В tg-tool вышел граф своего круга в Telegram, а документы Life OS стали отдельным открытым инструментом docgen: счёт, договор, акт или КП из шаблона и записей, с суммой прописью и без придуманных полей.</p>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/tg-tool">tg-tool</a></div>
 <ul class="tl-list">
 <li><span class="tl-text">В tg-tool появился граф своего круга в Telegram: люди, группы и связи между ними — одна HTML-страница, которая открывается без сети и не уходит в интернет; по таблице людей можно фильтровать, у каждого — его фото и то, что он писал о себе.</span></li>
+</ul>
+</div>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/docgen">docgen</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Вышел docgen 0.1.0: счёт, договор, акт или КП собираются в PDF из шаблона Markdown — из готовых полей или из записи документа, её сторон и строк сделки; сумма и дата прописью, следующий номер, а каждое пустое поле называется, а не придумывается. Русский и английский словари в комплекте.</span></li>
 </ul>
 </div>
 
@@ -685,5 +692,6 @@ og_image: "/assets/visuals/timeline.png"
 - [Proxy Tunnel](https://antonlozhkin.ru/cases/proxy-tunnel/) — Программа для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую.
 - [Автопостер](https://github.com/cookiespooky/autoposter) — Очередь постов для Threads: публикует только утверждённое, собирает статистику и готовит ИИ-помощнику сводку для следующих черновиков.
 - [tg-tool](https://github.com/cookiespooky/tg-tool) — Два узких входа в Telegram для ИИ-помощника: бот-приёмник с шифрованием на сервере и чтение личного аккаунта без права отправки.
+- [docgen](https://github.com/cookiespooky/docgen) — Документы из шаблонов Markdown: счёт, договор, акт, КП — из готовых полей или из записей, которые ведёт ИИ-помощник.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
