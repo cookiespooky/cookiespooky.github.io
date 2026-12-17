@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*114 изменений в 9 проектах: с 6 февраля 2026 по 10 декабря 2026.*
+*115 изменений в 9 проектах: с 6 февраля 2026 по 17 декабря 2026.*
+
+
+## 17 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Автопостер научился отвечать на кодовое слово под постами и показывать ссылки карточкой.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/autoposter">Автопостер</a></div>
+<ul class="tl-list">
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Автопостер отвечает на кодовое слово под вашими постами по утверждённому правилу и показывает ссылки в постах карточкой</span></li>
+</ul>
+</div>
 
 
 ## 10 декабря 2026
