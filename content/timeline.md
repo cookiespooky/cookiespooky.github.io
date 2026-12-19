@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*115 изменений в 9 проектах: с 6 февраля 2026 по 17 декабря 2026.*
+*116 изменений в 10 проектах: с 6 февраля 2026 по 19 декабря 2026.*
+
+
+## 19 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Dictator: локальная диктовка по клавише для Мака и Windows, русская речь с пунктуацией распознаётся без облака.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/dictator">Dictator</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Можно диктовать в любое поле ввода на Маке и Windows: зажать клавишу, сказать, отпустить — текст с пунктуацией вставится сам, а распознавание идёт на компьютере, без облака.</span></li>
+</ul>
+</div>
 
 
 ## 17 декабря 2026
@@ -705,5 +717,6 @@ og_image: "/assets/visuals/timeline.png"
 - [Автопостер](https://github.com/cookiespooky/autoposter) — Очередь постов для Threads: публикует только утверждённое, собирает статистику и готовит ИИ-помощнику сводку для следующих черновиков.
 - [tg-tool](https://github.com/cookiespooky/tg-tool) — Два узких входа в Telegram для ИИ-помощника: бот-приёмник с шифрованием на сервере и чтение личного аккаунта без права отправки.
 - [docgen](https://github.com/cookiespooky/docgen) — Документы из шаблонов Markdown: счёт, договор, акт, КП — из готовых полей или из записей, которые ведёт ИИ-помощник.
+- [Dictator](https://github.com/cookiespooky/dictator) — Диктовка по зажатой клавише на Маке и Windows: русская речь распознаётся прямо на компьютере, без облака.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
