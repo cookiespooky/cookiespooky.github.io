@@ -12,17 +12,24 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*117 изменений в 10 проектах: с 6 февраля 2026 по 21 декабря 2026.*
+*118 изменений в 11 проектах: с 6 февраля 2026 по 21 декабря 2026.*
 
 
 ## 21 декабря 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Proxy Tunnel 1.4.1: зависшее соединение с сервером программа теперь находит и переподключает сама, на Mac и на Windows.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышли Гусь для Mac, Windows и Android, который гуляет по экрану и отвечает голосом, и Proxy Tunnel 1.4.1: зависшее соединение с сервером программа теперь находит и переподключает сама.</p>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
 <li><span class="tl-kind">исправлено</span><span class="tl-text">Proxy Tunnel 1.4.1 для Mac и Windows: программа замечает, что соединение с сервером зависло, и переподключается сама, а занятый большим запросом туннель не обрывает. <a class="tl-more" href="https://antonlozhkin.ru/cases/proxy-tunnel/#chto-novogo">Открыть →</a></span></li>
+</ul>
+</div>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/goose">Гусь</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Вышел Гусь для Mac, Windows и Android. Он гуляет по экрану, даёт таскать себя за шею и отвечает голосом, а на телефоне работает без интернета. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.11.1">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -731,4 +738,5 @@ og_image: "/assets/visuals/timeline.png"
 - [docgen](https://github.com/cookiespooky/docgen) — Документы из шаблонов Markdown: счёт, договор, акт, КП — из готовых полей или из записей, которые ведёт ИИ-помощник.
 - [Dictator](https://github.com/cookiespooky/dictator) — Диктовка по зажатой клавише на Маке и Windows: русская речь распознаётся прямо на компьютере, без облака.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
+- [Гусь](https://github.com/cookiespooky/goose) — Белый гусь для Mac, Windows и Android: гуляет по экрану, гогочет и отвечает голосом.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
