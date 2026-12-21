@@ -12,7 +12,7 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*119 изменений в 11 проектах: с 6 февраля 2026 по 21 декабря 2026.*
+*120 изменений в 11 проектах: с 6 февраля 2026 по 21 декабря 2026.*
 
 
 ## 21 декабря 2026
@@ -30,6 +30,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/goose">Гусь</a></div>
 <ul class="tl-list">
 <li><span class="tl-text">Вышел Гусь для Mac, Windows и Android. Он гуляет по экрану, даёт таскать себя за шею и отвечает голосом, а на телефоне работает без интернета. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.11.1">Открыть →</a></span></li>
+<li><span class="tl-kind">исправлено</span><span class="tl-text">Гусь для Mac больше не портит собственную подпись во время работы: раньше macOS могла счесть программу повреждённой. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.12.1">Открыть →</a></span></li>
 <li><span class="tl-kind">улучшено</span><span class="tl-text">На Mac и Windows Гусь сам ставит распознавание речи одной кнопкой в настройках: без терминала и без Python. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.12.0">Открыть →</a></span></li>
 </ul>
 </div>

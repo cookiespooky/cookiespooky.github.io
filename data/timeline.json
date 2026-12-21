@@ -18,6 +18,14 @@
   },
   {
    "date": "2026-12-21",
+   "kind": "исправлено",
+   "link": "https://github.com/cookiespooky/goose/releases/tag/v0.12.1",
+   "part": "",
+   "project": "goose",
+   "text": "Гусь для Mac больше не портит собственную подпись во время работы: раньше macOS могла счесть программу повреждённой."
+  },
+  {
+   "date": "2026-12-21",
    "kind": "улучшено",
    "link": "https://github.com/cookiespooky/goose/releases/tag/v0.12.0",
    "part": "",
