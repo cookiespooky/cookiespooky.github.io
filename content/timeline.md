@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*116 изменений в 10 проектах: с 6 февраля 2026 по 19 декабря 2026.*
+*117 изменений в 10 проектах: с 6 февраля 2026 по 21 декабря 2026.*
+
+
+## 21 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Proxy Tunnel 1.4.1: зависшее соединение с сервером программа теперь находит и переподключает сама, на Mac и на Windows.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
+<ul class="tl-list">
+<li><span class="tl-kind">исправлено</span><span class="tl-text">Proxy Tunnel 1.4.1 для Mac и Windows: программа замечает, что соединение с сервером зависло, и переподключается сама, а занятый большим запросом туннель не обрывает. <a class="tl-more" href="https://antonlozhkin.ru/cases/proxy-tunnel/#chto-novogo">Открыть →</a></span></li>
+</ul>
+</div>
 
 
 ## 19 декабря 2026
