@@ -42,9 +42,9 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/goose">Гусь</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Вышел Гусь для Mac, Windows и Android. Он гуляет по экрану, даёт таскать себя за шею и отвечает голосом, а на телефоне работает без интернета. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.11.1">Открыть →</a></span></li>
-<li><span class="tl-kind">исправлено</span><span class="tl-text">Гусь для Mac больше не портит собственную подпись во время работы: раньше macOS могла счесть программу повреждённой. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.12.1">Открыть →</a></span></li>
-<li><span class="tl-kind">улучшено</span><span class="tl-text">На Mac и Windows Гусь сам ставит распознавание речи одной кнопкой в настройках: без терминала и без Python. <a class="tl-more" href="https://github.com/cookiespooky/goose/releases/tag/v0.12.0">Открыть →</a></span></li>
+<li><span class="tl-text">Вышел Гусь для Mac, Windows и Android. Он гуляет по экрану, даёт таскать себя за шею и отвечает голосом, а на телефоне работает без интернета.</span></li>
+<li><span class="tl-kind">исправлено</span><span class="tl-text">Гусь для Mac больше не портит собственную подпись во время работы: раньше macOS могла счесть программу повреждённой.</span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На Mac и Windows Гусь сам ставит распознавание речи одной кнопкой в настройках: без терминала и без Python.</span></li>
 </ul>
 </div>
 
@@ -99,7 +99,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/tg-tool">tg-tool</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить. <a class="tl-more" href="https://github.com/cookiespooky/tg-tool/releases/tag/v0.1.0">Открыть →</a></span></li>
+<li><span class="tl-text">Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить.</span></li>
 </ul>
 </div>
 
@@ -111,7 +111,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/autoposter">Автопостер</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Вышел Автопостер 0.1.0: ИИ-помощник пишет черновики для Threads по залетевшим постам аккаунта, выходят только утверждённые, по расписанию, с видео и каруселями, а статистика возвращается к нему для следующей пачки. <a class="tl-more" href="https://github.com/cookiespooky/autoposter/releases/tag/v0.1.0">Открыть →</a></span></li>
+<li><span class="tl-text">Вышел Автопостер 0.1.0: ИИ-помощник пишет черновики для Threads по залетевшим постам аккаунта, выходят только утверждённые, по расписанию, с видео и каруселями, а статистика возвращается к нему для следующей пачки.</span></li>
 </ul>
 </div>
 
@@ -201,7 +201,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">улучшено</span><span class="tl-text">На Windows Codex и Gemini в терминале идут через свой сервер сами, без ручных команд, а при оборванной связи не уходят напрямую; уведомление о новой версии теперь видят только те, для чьей системы она вышла <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3.1">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На Windows Codex и Gemini в терминале идут через свой сервер сами, без ручных команд, а при оборванной связи не уходят напрямую; уведомление о новой версии теперь видят только те, для чьей системы она вышла <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -227,8 +227,8 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">улучшено</span><span class="tl-text">На Mac Codex и Gemini в терминале идут через свой сервер сами, без ручных команд; по желанию — расширение Codex или весь VS Code, а точка у значка показывает состояние туннеля <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3">Открыть →</a></span></li>
-<li><span class="tl-kind">исправлено</span><span class="tl-text">На Mac всегда работает одна копия Proxy Tunnel: старая копия, оставшаяся на диске, больше не запускается рядом после перезагрузки <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2.1">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">На Mac Codex и Gemini в терминале идут через свой сервер сами, без ручных команд; по желанию — расширение Codex или весь VS Code, а точка у значка показывает состояние туннеля <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel">Открыть →</a></span></li>
+<li><span class="tl-kind">исправлено</span><span class="tl-text">На Mac всегда работает одна копия Proxy Tunnel: старая копия, оставшаяся на диске, больше не запускается рядом после перезагрузки <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -357,7 +357,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-kind">улучшено</span><span class="tl-text">Сайты Gemini и ChatGPT идут через свой сервер сразу после установки, без ручной настройки списка сайтов <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Сайты Gemini и ChatGPT идут через свой сервер сразу после установки, без ручной настройки списка сайтов <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel">Открыть →</a></span></li>
 </ul>
 </div>
 
@@ -388,7 +388,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://antonlozhkin.ru/cases/proxy-tunnel/">Proxy Tunnel</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Вышла первая версия для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую, сервер настраивается из программы одной кнопкой <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.0">Открыть →</a></span></li>
+<li><span class="tl-text">Вышла первая версия для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую, сервер настраивается из программы одной кнопкой <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel">Открыть →</a></span></li>
 <li><span class="tl-kind">улучшено</span><span class="tl-text">Программа сама сообщает, когда вышла новая версия, а кнопка «?» в её окне объясняет, с чего начать</span></li>
 <li><span class="tl-kind">улучшено</span><span class="tl-text">Установку можно пройти вместе с ИИ-помощником: он ведёт по шагам по инструкции из репозитория и знает, что делать при каждой ошибке <a class="tl-more" href="https://github.com/cookiespooky/proxy-tunnel#readme">Открыть →</a></span></li>
 </ul>
@@ -442,7 +442,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Готовый сайт можно проверить по SEO-чек-листу одной командой, без интернета: битые ссылки, ссылки через перенаправление, страницы-сироты, OG-картинки, карта сайта; новый вид страниц добавляется одной командой, а llms.txt собирается сам <a class="tl-more" href="https://github.com/cookiespooky/notepub/releases/tag/v0.1.10">Открыть →</a></span></li>
+<li><span class="tl-text">Готовый сайт можно проверить по SEO-чек-листу одной командой, без интернета: битые ссылки, ссылки через перенаправление, страницы-сироты, OG-картинки, карта сайта; новый вид страниц добавляется одной командой, а llms.txt собирается сам</span></li>
 </ul>
 </div>
 
@@ -473,7 +473,7 @@ og_image: "/assets/visuals/timeline.png"
 <ul class="tl-list">
 <li><span class="tl-text">Notepub открыт по лицензии MIT: его можно брать, менять и использовать в своих проектах.</span></li>
 <li><span class="tl-kind">улучшено</span><span class="tl-text">Документация Notepub обновлена под версию 0.1.9: новый раздел про SEO, рабочие ссылки между страницами <a class="tl-more" href="https://antonlozhkin.ru/np/ru/">Открыть →</a></span></li>
-<li><span class="tl-kind">улучшено</span><span class="tl-text">Сборка сама проверяет SEO страниц и подсказывает, где нет описания или повторяется заголовок; у записей появились RSS, даты из истории и разметка для поисковиков <a class="tl-more" href="https://github.com/cookiespooky/notepub/releases/tag/v0.1.9">Открыть →</a></span></li>
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Сборка сама проверяет SEO страниц и подсказывает, где нет описания или повторяется заголовок; у записей появились RSS, даты из истории и разметка для поисковиков</span></li>
 <li><span class="tl-kind">исправлено</span><span class="tl-text">Ссылки на сайтах Notepub снова открываются в той же вкладке, а не каждая в новой <a class="tl-more" href="https://antonlozhkin.ru/np-template-docs/">Открыть →</a></span></li>
 <li><span class="tl-kind">улучшено</span><span class="tl-text">Три готовых шаблона сайта, который ведётся в Obsidian: документация, сайт услуг и личный блог — у каждого живое демо и кнопка, чтобы взять его себе <a class="tl-more" href="https://antonlozhkin.ru/np/ru/docs/template-repos/">Открыть →</a></span></li>
 </ul>
@@ -710,7 +710,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Длинные списки делятся на страницы, а одна и та же папка всегда даёт один и тот же сайт. <a class="tl-more" href="https://github.com/cookiespooky/notepub/releases/tag/v0.1.8">Открыть →</a></span></li>
+<li><span class="tl-text">Длинные списки делятся на страницы, а одна и та же папка всегда даёт один и тот же сайт.</span></li>
 </ul>
 </div>
 
@@ -734,7 +734,7 @@ og_image: "/assets/visuals/timeline.png"
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
 <ul class="tl-list">
-<li><span class="tl-text">Вышла первая версия Notepub: сайт из папки с текстами собирается одной командой. <a class="tl-more" href="https://github.com/cookiespooky/notepub/releases/tag/v0.1.0">Открыть →</a></span></li>
+<li><span class="tl-text">Вышла первая версия Notepub: сайт из папки с текстами собирается одной командой.</span></li>
 </ul>
 </div>
 

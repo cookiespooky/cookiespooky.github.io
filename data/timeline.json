@@ -27,7 +27,7 @@
   {
    "date": "2026-12-21",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/goose/releases/tag/v0.11.1",
+   "link": "https://github.com/cookiespooky/goose",
    "part": "",
    "project": "goose",
    "text": "Вышел Гусь для Mac, Windows и Android. Он гуляет по экрану, даёт таскать себя за шею и отвечает голосом, а на телефоне работает без интернета."
@@ -35,7 +35,7 @@
   {
    "date": "2026-12-21",
    "kind": "исправлено",
-   "link": "https://github.com/cookiespooky/goose/releases/tag/v0.12.1",
+   "link": "https://github.com/cookiespooky/goose",
    "part": "",
    "project": "goose",
    "text": "Гусь для Mac больше не портит собственную подпись во время работы: раньше macOS могла счесть программу повреждённой."
@@ -43,7 +43,7 @@
   {
    "date": "2026-12-21",
    "kind": "улучшено",
-   "link": "https://github.com/cookiespooky/goose/releases/tag/v0.12.0",
+   "link": "https://github.com/cookiespooky/goose",
    "part": "",
    "project": "goose",
    "text": "На Mac и Windows Гусь сам ставит распознавание речи одной кнопкой в настройках: без терминала и без Python."
@@ -83,7 +83,7 @@
   {
    "date": "2026-12-08",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/tg-tool/releases/tag/v0.1.0",
+   "link": "https://github.com/cookiespooky/tg-tool",
    "part": "",
    "project": "tgtool",
    "text": "Вышел tg-tool 0.1.0: ИИ-помощник получает пересланное и сообщения рабочих чатов через бота-приёмник, который шифрует всё на сервере ключом владельца, и читает новое в личном аккаунте Telegram без отметок о прочтении и без права что-либо отправить."
@@ -91,7 +91,7 @@
   {
    "date": "2026-12-07",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/autoposter/releases/tag/v0.1.0",
+   "link": "https://github.com/cookiespooky/autoposter",
    "part": "",
    "project": "autoposter",
    "text": "Вышел Автопостер 0.1.0: ИИ-помощник пишет черновики для Threads по залетевшим постам аккаунта, выходят только утверждённые, по расписанию, с видео и каруселями, а статистика возвращается к нему для следующей пачки."
@@ -187,7 +187,7 @@
   {
    "date": "2026-11-15",
    "kind": "улучшено",
-   "link": "https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3.1",
+   "link": "https://github.com/cookiespooky/proxy-tunnel",
    "part": "",
    "project": "proxytunnel",
    "text": "На Windows Codex и Gemini в терминале идут через свой сервер сами, без ручных команд, а при оборванной связи не уходят напрямую; уведомление о новой версии теперь видят только те, для чьей системы она вышла"
@@ -211,7 +211,7 @@
   {
    "date": "2026-11-14",
    "kind": "улучшено",
-   "link": "https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.3",
+   "link": "https://github.com/cookiespooky/proxy-tunnel",
    "part": "",
    "project": "proxytunnel",
    "text": "На Mac Codex и Gemini в терминале идут через свой сервер сами, без ручных команд; по желанию — расширение Codex или весь VS Code, а точка у значка показывает состояние туннеля"
@@ -219,7 +219,7 @@
   {
    "date": "2026-11-14",
    "kind": "исправлено",
-   "link": "https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2.1",
+   "link": "https://github.com/cookiespooky/proxy-tunnel",
    "part": "",
    "project": "proxytunnel",
    "text": "На Mac всегда работает одна копия Proxy Tunnel: старая копия, оставшаяся на диске, больше не запускается рядом после перезагрузки"
@@ -451,7 +451,7 @@
   {
    "date": "2026-11-03",
    "kind": "улучшено",
-   "link": "https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.2",
+   "link": "https://github.com/cookiespooky/proxy-tunnel",
    "part": "",
    "project": "proxytunnel",
    "text": "Сайты Gemini и ChatGPT идут через свой сервер сразу после установки, без ручной настройки списка сайтов"
@@ -475,7 +475,7 @@
   {
    "date": "2026-11-01",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/proxy-tunnel/releases/tag/v1.0",
+   "link": "https://github.com/cookiespooky/proxy-tunnel",
    "part": "",
    "project": "proxytunnel",
    "text": "Вышла первая версия для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую, сервер настраивается из программы одной кнопкой"
@@ -555,7 +555,7 @@
   {
    "date": "2026-10-23",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/notepub/releases/tag/v0.1.10",
+   "link": "https://github.com/cookiespooky/notepub",
    "part": "",
    "project": "notepub",
    "text": "Готовый сайт можно проверить по SEO-чек-листу одной командой, без интернета: битые ссылки, ссылки через перенаправление, страницы-сироты, OG-картинки, карта сайта; новый вид страниц добавляется одной командой, а llms.txt собирается сам"
@@ -619,7 +619,7 @@
   {
    "date": "2026-10-22",
    "kind": "улучшено",
-   "link": "https://github.com/cookiespooky/notepub/releases/tag/v0.1.9",
+   "link": "https://github.com/cookiespooky/notepub",
    "part": "",
    "project": "notepub",
    "text": "Сборка сама проверяет SEO страниц и подсказывает, где нет описания или повторяется заголовок; у записей появились RSS, даты из истории и разметка для поисковиков"
@@ -955,7 +955,7 @@
   {
    "date": "2026-09-10",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/notepub/releases/tag/v0.1.8",
+   "link": "https://github.com/cookiespooky/notepub",
    "part": "",
    "project": "notepub",
    "text": "Длинные списки делятся на страницы, а одна и та же папка всегда даёт один и тот же сайт."
@@ -971,7 +971,7 @@
   {
    "date": "2026-02-06",
    "kind": "новое",
-   "link": "https://github.com/cookiespooky/notepub/releases/tag/v0.1.0",
+   "link": "https://github.com/cookiespooky/notepub",
    "part": "",
    "project": "notepub",
    "text": "Вышла первая версия Notepub: сайт из папки с текстами собирается одной командой."
