@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*120 изменений в 11 проектах: с 6 февраля 2026 по 21 декабря 2026.*
+*121 изменение в 12 проектах: с 6 февраля 2026 по 22 декабря 2026.*
+
+
+## 22 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Медиамейкер: ролики с голосом и картинки по шаблонам, сначала как страница для правок, потом как видео в нужном формате.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/mediamaker">Медиамейкер</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Вышел Медиамейкер: анимированные ролики с голосом и картинки по шаблонам по описанию словами или по примеру. Сначала страница, которую можно посмотреть и поправить, потом видео в любом формате, от вертикального до широкого.</span></li>
+</ul>
+</div>
 
 
 ## 21 декабря 2026
@@ -741,4 +753,5 @@ og_image: "/assets/visuals/timeline.png"
 - [Dictator](https://github.com/cookiespooky/dictator) — Диктовка по зажатой клавише на Маке и Windows: русская речь распознаётся прямо на компьютере, без облака.
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Гусь](https://github.com/cookiespooky/goose) — Белый гусь для Mac, Windows и Android: гуляет по экрану, гогочет и отвечает голосом.
+- [Медиамейкер](https://github.com/cookiespooky/mediamaker) — Анимированные ролики с голосом и картинки по шаблонам: по описанию словами или по примеру.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
