@@ -12,12 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*122 изменения в 12 проектах: с 6 февраля 2026 по 22 декабря 2026.*
+*123 изменения в 12 проектах: с 6 февраля 2026 по 22 декабря 2026.*
 
 
 ## 22 декабря 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Медиамейкер: ролики с голосом, мультики с персонажами и картинки по шаблонам, сначала как страница для правок, потом как видео в нужном формате.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Медиамейкер: ролики с голосом, мультики с персонажами и картинки по шаблонам, сначала как страница для правок, потом как видео в нужном формате. Автопостер теперь публикует и в Telegram-канал.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/autoposter">Автопостер</a></div>
+<ul class="tl-list">
+<li><span class="tl-kind">улучшено</span><span class="tl-text">Автопостер публикует и в Telegram-канал: утверждённые посты уходят через вашего бота, а просмотры канала возвращаются к нейронке для следующей пачки.</span></li>
+</ul>
+</div>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/mediamaker">Медиамейкер</a></div>
@@ -748,7 +755,7 @@ og_image: "/assets/visuals/timeline.png"
 - [Языковой тьютор](https://t.me/linguotutorobot) — Тьютор для занятий языком в Telegram и ВКонтакте.
 - [Notepub](https://github.com/cookiespooky/notepub) — Движок, который собирает сайт из папки с текстами.
 - [Proxy Tunnel](https://antonlozhkin.ru/cases/proxy-tunnel/) — Программа для Mac и Windows: Claude и выбранные сайты идут через свой сервер, остальное — напрямую.
-- [Автопостер](https://github.com/cookiespooky/autoposter) — Очередь постов для Threads: публикует только утверждённое, собирает статистику и готовит ИИ-помощнику сводку для следующих черновиков.
+- [Автопостер](https://github.com/cookiespooky/autoposter) — Очередь постов для Threads и Telegram-канала: публикует только утверждённое, собирает статистику и готовит нейронке сводку для следующих черновиков.
 - [tg-tool](https://github.com/cookiespooky/tg-tool) — Два узких входа в Telegram для ИИ-помощника: бот-приёмник с шифрованием на сервере и чтение личного аккаунта без права отправки.
 - [docgen](https://github.com/cookiespooky/docgen) — Документы из шаблонов Markdown: счёт, договор, акт, КП — из готовых полей или из записей, которые ведёт ИИ-помощник.
 - [Dictator](https://github.com/cookiespooky/dictator) — Диктовка по зажатой клавише на Маке и Windows: русская речь распознаётся прямо на компьютере, без облака.
