@@ -12,7 +12,19 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*123 изменения в 12 проектах: с 6 февраля 2026 по 22 декабря 2026.*
+*124 изменения в 12 проектах: с 6 февраля 2026 по 25 декабря 2026.*
+
+
+## 25 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышло исправление Notepub для сборки сайтов на Windows.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
+<ul class="tl-list">
+<li><span class="tl-kind">исправлено</span><span class="tl-text">В Notepub 0.1.11 исправлена ошибка «Отказано в доступе», которая прерывала сборку сайта на Windows при сохранении индекса.</span></li>
+</ul>
+</div>
 
 
 ## 22 декабря 2026
