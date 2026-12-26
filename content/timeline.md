@@ -12,12 +12,46 @@ visual: "/assets/visuals/timeline.svg"
 og_image: "/assets/visuals/timeline.png"
 ---
 
-*124 изменения в 12 проектах: с 6 февраля 2026 по 25 декабря 2026.*
+*143 изменения в 13 проектах: с 6 февраля 2026 по 26 декабря 2026.*
+
+
+## 26 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Life OS можно скачать с GitHub и установить у себя. В Threesome with models можно собрать несколько ИИ-помощников в одном чате и вмешаться в их спор в любой момент.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
+<ul class="tl-list">
+<li><span class="tl-part">Главная страница</span><span class="tl-text">В чате можно развернуть ход работы Claude и Codex, открыть картинку из сообщения и скачать её. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-text">Исходный код Life OS открыт на GitHub, и теперь можно установить ядро для работы со своими файлами и отдельно подключить панель с чатом и экраном «Сегодня». <a class="tl-more" href="https://github.com/cookiespooky/lifeos">Открыть →</a></span></li>
+<li><span class="tl-part">Главная страница</span><span class="tl-text">На iPhone при первом входе «Сегодня» получает доступ к данным без повторного открытия страницы. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-part">Страница «Сегодня»</span><span class="tl-text">На странице «Сегодня» можно добавить кнопку обновления показателей. Запрос выполняется без обращения к чату. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/today/">Открыть →</a></span></li>
+<li><span class="tl-part">Главная страница</span><span class="tl-text">На телефоне панель открывает «Сегодня» после входа. Если браузер не может записать кэш, данные всё равно загружаются по сети. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-part">Главная страница</span><span class="tl-text">При открытии панели виден индикатор загрузки. В редакторе можно скопировать путь к файлу для чата. Страницу можно убрать из бокового меню и оставить ссылку на неё на главной. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-part">Статистика соцсетей</span><span class="tl-text">Раздел «Соцсети» в панели теперь подключают отдельно для каждого хранилища. Показатели можно вывести на «Сегодня» и без этого раздела. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/social-stats/">Открыть →</a></span></li>
+</ul>
+</div>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/threesome-ai">Threesome with models</a></div>
+<ul class="tl-list">
+<li><span class="tl-text">Вышел чат с открытым кодом, в котором Claude, GPT и другие ИИ-помощники видят ответы друг друга. Можно попросить их проверить один ответ на всех или дать каждому высказаться отдельно.</span></li>
+</ul>
+</div>
 
 
 ## 25 декабря 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышло исправление Notepub для сборки сайтов на Windows.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышло исправление Notepub для сборки сайтов на Windows. В тестовой сборке Life OS исправили установку плагина в папки с пробелами.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
+<ul class="tl-list">
+<li><span class="tl-part">Сводка нового</span><span class="tl-text">В тестовой сборке для Windows зависший сборщик сводки больше не меняет сохранённые данные после остановки. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/news/">Открыть →</a></span></li>
+<li><span class="tl-kind">исправлено</span><span class="tl-text">В тестовой сборке для Windows исправлена установка плагина Obsidian в хранилища с пробелами в пути.</span></li>
+<li><span class="tl-part">Сайт из своих записей</span><span class="tl-text">Образец сайта из заметок собирается на Windows с Notepub 0.1.11. Скрипт сам находит Python, установленный вместе с ядром. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/site/">Открыть →</a></span></li>
+</ul>
+</div>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
@@ -27,9 +61,40 @@ og_image: "/assets/visuals/timeline.png"
 </div>
 
 
+## 23 декабря 2026
+
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Проверил сборку сайта на Windows и первый запуск пульта Life OS. Уточнил, какие банковские операции доступны.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
+<ul class="tl-list">
+<li><span class="tl-part">Главная страница</span><span class="tl-text">При первом запуске пульт добавляет примеры только в пустую папку. Если там уже есть записи, проверка подсказывает, как добавить страницу вручную. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-part">Главная страница</span><span class="tl-text">Проверка пустого пульта сообщает порядок первого запуска, не создавая страницы сама. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-part">Деньги: план и факт</span><span class="tl-text">Уточнены границы банков: ВТБ пока предоставляет только локальную диагностику без сетевого чтения. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/money/">Открыть →</a></span></li>
+</ul>
+</div>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://github.com/cookiespooky/notepub">Notepub</a></div>
+<ul class="tl-list">
+<li><span class="tl-kind">исправлено</span><span class="tl-text">На Windows исправил запись индекса. Проверил на сборке сайта Life OS. Исправление пока доступно только в локальной сборке.</span></li>
+</ul>
+</div>
+
+
 ## 22 декабря 2026
 
-<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Медиамейкер: ролики с голосом, мультики с персонажами и картинки по шаблонам, сначала как страница для правок, потом как видео в нужном формате. Автопостер теперь публикует и в Telegram-канал.</p>
+<p class="tl-short"><span class="tl-short__label">Коротко</span>Вышел Медиамейкер: ролики с голосом, мультики с персонажами и картинки по шаблонам, сначала как страница для правок, потом как видео в нужном формате. Автопостер теперь публикует и в Telegram-канал; в Life OS уточнён состав ядра и отдельной панели, первый запуск начинается с местного вопроса, а сводка не запускает занятый источник повторно.</p>
+
+<div class="tl-card">
+<div class="tl-card__head"><a href="https://lifeos.antonlozhkin.ru/">Life OS</a></div>
+<ul class="tl-list">
+<li><span class="tl-part">Главная страница</span><span class="tl-text">В описании Life OS отдельно названы ядро, панель и подключения, которые требуют индивидуальной настройки. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/home/">Открыть →</a></span></li>
+<li><span class="tl-part">Сводка нового</span><span class="tl-text">Первый запуск Life OS начинается с одного вопроса по своим файлам; подключение источников и установка выбираются после первого местного результата. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/news/">Открыть →</a></span></li>
+<li><span class="tl-part">Задачи</span><span class="tl-text">Первый список задач можно получить короче, сохранив ссылку на исходную строку и доступ к полной записи. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/tasks/">Открыть →</a></span></li>
+<li><span class="tl-part">Сводка нового</span><span class="tl-text">Повторный запрос сводки сообщает о занятом источнике и не начинает второй одновременный разбор. <a class="tl-more" href="https://lifeos.antonlozhkin.ru/chto-vnutri/news/">Открыть →</a></span></li>
+</ul>
+</div>
 
 <div class="tl-card">
 <div class="tl-card__head"><a href="https://github.com/cookiespooky/autoposter">Автопостер</a></div>
@@ -774,4 +839,5 @@ og_image: "/assets/visuals/timeline.png"
 - [One Bit Music](https://antonlozhkin.ru/lab/1bitmusic/) — Музыкальный инструмент на одном бите.
 - [Гусь](https://github.com/cookiespooky/goose) — Белый гусь для Mac, Windows и Android: гуляет по экрану, гогочет и отвечает голосом.
 - [Медиамейкер](https://github.com/cookiespooky/mediamaker) — Анимированные ролики с голосом и картинки по шаблонам: по описанию словами или по примеру.
+- [Threesome with models](https://github.com/cookiespooky/threesome-ai) — Общий чат с несколькими ИИ-помощниками на своём компьютере.
 - [Эксперимент с отрицательным результатом](https://github.com/cookiespooky/consciousness-revelation) — Заранее зарегистрированный эксперимент: гипотеза не подтвердилась, и это записано как есть.
